@@ -1,26 +1,21 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --foreground: #0f172a;
 }
 
 body {
-  background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Logo එකේ Navy සහ Cyan පාටවල් සියුම්ව මුසු කළ Tech Gradient එකක් */
+  background: 
+    radial-gradient(at 0% 0%, #ecfeff 0%, transparent 50%), /* වම් පසින් ලා Cyan */
+    radial-gradient(at 100% 0%, #e0f2fe 0%, transparent 50%), /* දකුණු පසින් ලා Blue */
+    radial-gradient(at 100% 100%, #dbeafe 0%, transparent 50%), /* පහළින් සියුම් Navy tint එකක් */
+    #f8fafc; /* මූලික පසුබිම් පාට (Slate 50) */
+    
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
 }
